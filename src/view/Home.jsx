@@ -36,14 +36,21 @@ function Home() {
           <div className="relative w-full h-[70%]">
             <div className="absolute inset-0 bg-gray-600 rounded-3xl translate-x-4 translate-y-4 -scale-z-50  opacity-70"></div>
             <div className="absolute inset-0 bg-gray-900 rounded-3xl translate-x-2 translate-y-2 -scale-z-75  opacity-70"></div>
-            <div className="absolute w-full h-full bg-gray-950 rounded-3xl z-0 px-8 py-9 text-white">
-              <span class="border border-zinc-700 px-2 py-1 rounded text-xs">
+            <div className="absolute  w-full h-full bg-gray-950 rounded-3xl z-0 px-8 py-9 text-white flex flex-col">
+              <span class="self-start border border-zinc-700 px-2 py-1 rounded text-xs">
                 React JS
               </span>
-              <h3 class="text-2xl font-bold mt-4">Give me some food</h3>
+              <h3 class="text-2xl font-bold mt-4">
+              ScanBlill
+              </h3>
               <p class="text-gray-400 text-sm">
                 This is a React JS application...
               </p>
+              <span className="mt-auto self-end px-4 py-1.5 border border-zinc-700 rounded-xl font-medium">
+                <Link to="/project" className="text-2xl">
+                  open
+                </Link>
+              </span>
             </div>
           </div>
         </div>
@@ -76,7 +83,7 @@ function Home() {
             <h1 className="text-4xl font-medium font-serif">Resume</h1>
             <div className=" h-1/2 w-[60%] border flex justify-evenly items-center bg-gray-950 rounded-3xl mx-8 max-md:mx-0 max-md:w-full max-md:mt-4">
               <h2 className="text-lg font-medium text-white">
-                Moredetails about my career
+                Moredetails about me
               </h2>
               <button className="w-[20%] h-1/2 bg-white rounded-xl text-xl max-md:h-[60%]">
                 <a
