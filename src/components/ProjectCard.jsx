@@ -4,14 +4,14 @@ function ProjectCard({ title, description, tags, videoSrc, githubLink, liveLink 
       <div className="w-full h-full flex flex-col">
         
         {/* ส่วนวิดีโอ  */}
-        <div className="w-full aspect-video bg-gray-950 rounded-t-[22px]  relative group max-md:aspect-square">
+        <div className="w-full aspect-video bg-gray-950 rounded-t-[22px]  relative group ">
           <video
             src={videoSrc}
             autoPlay
             loop
             muted
             playsInline
-            className="w-full h-full object-cover rounded-t-[22px] grayscale group-hover:grayscale-0 transition-all duration-500"
+            className="w-full h-full object-cover rounded-t-[22px] grayscale group-hover:grayscale-0 transition-all duration-500 "
           />
           <div className="absolute top-4 left-4 bg-black/60 text-white px-3 py-1 rounded-full text-xs backdrop-blur-md">
             Demo Clip
